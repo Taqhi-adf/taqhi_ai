@@ -5,6 +5,7 @@ An industry-grade `README.md` for your GitHub repository tailored to present you
 Absolutely. I would keep your **Qwen3/Ollama SQL AI Agent** and **SQL Server → WhatsApp Alert** as two separate services, then bring both into one professional Streamlit dashboard.
 ![Uploading SQL Server AI Operations Center.png…]()
 
+
 A good industry-style structure is:
 
 ```text
